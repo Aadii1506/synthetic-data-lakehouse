@@ -1,0 +1,150 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.hypothesis/
+*.cover
+*.py,cover
+
+# Virtual environments
+etl_env/
+etl_env_old/
+.venv/
+venv/
+ENV/
+env/
+
+# ============================================
+# Environment & secrets
+# ============================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# ============================================
+# Apache Airflow
+# ============================================
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+logs/
+airflow/logs/
+
+# ============================================
+# Great Expectations
+# ============================================
+quality/great_expectations/uncommitted/
+quality/great_expectations/.ge_store_backend_id
+
+# ============================================
+# Databricks / Spark / Delta
+# ============================================
+.databricks/
+*.dbc
+_checkpoints/
+.spark-warehouse/
+derby.log
+metastore_db/
+spark-warehouse/
+
+# ============================================
+# Synthetic data & ML artifacts
+# ============================================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+models/
+checkpoints/
+outputs/
+data/raw/
+data/processed/
+data/synthetic/
+!data/.gitkeep
+
+# ============================================
+# Jupyter / IPython
+# ============================================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ============================================
+# Docker
+# ============================================
+docker-compose.override.yml
+
+# ============================================
+# IDE & editors
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ============================================
+# OS
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================
+# Logs & temp files
+# ============================================
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
