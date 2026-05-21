@@ -1,3 +1,17 @@
 {
-  "tables": []
+  "tables": [
+    {
+      "name": "customer_360",
+      "primary_key": "customer_id",
+      "synthetic_target": true,
+      "column_overrides": {
+        "customer_id": { "sdtype": "id" },
+        "email": { "sdtype": "email" },
+        "registration_date": { "sdtype": "datetime", "datetime_format": "%Y-%m-%d" },
+        "age_group": { "sdtype": "categorical" },
+        "customer_segment": { "sdtype": "categorical" },
+        "country": { "sdtype": "categorical" }
+      }
+    }
+  ]
 }

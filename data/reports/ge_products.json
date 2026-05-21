@@ -1,0 +1,26 @@
+{
+  "table": "products",
+  "passed": true,
+  "expectations": [
+    {
+      "expectation": "table_not_empty",
+      "success": true,
+      "meta": {
+        "row_count": 5
+      }
+    },
+    {
+      "expectation": "product_id_not_null",
+      "success": true,
+      "meta": {}
+    },
+    {
+      "expectation": "product_id_mostly_unique",
+      "success": true,
+      "meta": {
+        "dup_rate": 0.0
+      }
+    }
+  ],
+  "row_count": 5
+}

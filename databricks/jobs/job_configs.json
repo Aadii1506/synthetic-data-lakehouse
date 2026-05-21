@@ -1,3 +1,51 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "name": "bronze_ingestion",
+      "notebook_path": "/Workspace/synthetic-data-lakehouse/databricks/notebooks/01_bronze_ingestion",
+      "parameters": {
+        "extraction_date": "{{ ds }}",
+        "landing_path": "/mnt/datalake/landing"
+      },
+      "cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "i3.xlarge",
+        "num_workers": 2
+      }
+    },
+    {
+      "name": "silver_transformation",
+      "notebook_path": "/Workspace/synthetic-data-lakehouse/databricks/notebooks/02_silver_transformation",
+      "parameters": {
+        "extraction_date": "{{ ds }}"
+      },
+      "cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "i3.xlarge",
+        "num_workers": 2
+      }
+    },
+    {
+      "name": "gold_aggregation",
+      "notebook_path": "/Workspace/synthetic-data-lakehouse/databricks/notebooks/03_gold_aggregation",
+      "parameters": {},
+      "cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "i3.xlarge",
+        "num_workers": 2
+      }
+    },
+    {
+      "name": "synthetic_generation",
+      "notebook_path": "/Workspace/synthetic-data-lakehouse/databricks/notebooks/04_synthetic_generation",
+      "parameters": {
+        "run_date": "{{ ds }}"
+      },
+      "cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "i3.xlarge",
+        "num_workers": 2
+      }
+    }
+  ]
 }

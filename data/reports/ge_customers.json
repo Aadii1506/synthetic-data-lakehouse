@@ -1,0 +1,33 @@
+{
+  "table": "customers",
+  "passed": true,
+  "expectations": [
+    {
+      "expectation": "table_not_empty",
+      "success": true,
+      "meta": {
+        "row_count": 10
+      }
+    },
+    {
+      "expectation": "customer_id_not_null",
+      "success": true,
+      "meta": {}
+    },
+    {
+      "expectation": "customer_id_mostly_unique",
+      "success": true,
+      "meta": {
+        "dup_rate": 0.0
+      }
+    },
+    {
+      "expectation": "email_mostly_valid",
+      "success": true,
+      "meta": {
+        "valid_rate": 1.0
+      }
+    }
+  ],
+  "row_count": 10
+}

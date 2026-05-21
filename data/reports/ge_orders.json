@@ -1,0 +1,26 @@
+{
+  "table": "orders",
+  "passed": true,
+  "expectations": [
+    {
+      "expectation": "table_not_empty",
+      "success": true,
+      "meta": {
+        "row_count": 12
+      }
+    },
+    {
+      "expectation": "order_id_not_null",
+      "success": true,
+      "meta": {}
+    },
+    {
+      "expectation": "order_id_mostly_unique",
+      "success": true,
+      "meta": {
+        "dup_rate": 0.0
+      }
+    }
+  ],
+  "row_count": 12
+}

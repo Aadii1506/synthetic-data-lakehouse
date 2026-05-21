@@ -1,0 +1,255 @@
+{
+  "sdv_quality_score": 0.52,
+  "sdv_diagnostic": "SDV unavailable \u2014 statistical checks only",
+  "statistical_summary": {
+    "total_tests": 25,
+    "passed": 13,
+    "failed": 12,
+    "pass_rate": 52.0,
+    "overall_assessment": "FAIL",
+    "test_details": [
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "age",
+        "ks_statistic": 0.35,
+        "p_value": 0.3686,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "total_orders",
+        "ks_statistic": 0.4,
+        "p_value": 0.2214,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "lifetime_value",
+        "ks_statistic": 0.15,
+        "p_value": 0.998,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "avg_order_value",
+        "ks_statistic": 0.15,
+        "p_value": 0.998,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "categories_purchased",
+        "ks_statistic": 0.55,
+        "p_value": 0.029,
+        "distributions_similar": "False",
+        "interpretation": "Distributions are significantly different"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "customer_tenure_days",
+        "ks_statistic": 0.55,
+        "p_value": 0.029,
+        "distributions_similar": "False",
+        "interpretation": "Distributions are significantly different"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "total_transactions",
+        "ks_statistic": 0.45,
+        "p_value": 0.1218,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "weekend_transactions",
+        "ks_statistic": 0.35,
+        "p_value": 0.3686,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "recency_days",
+        "ks_statistic": 0.25,
+        "p_value": 0.7838,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "r_score",
+        "ks_statistic": 0.35,
+        "p_value": 0.3686,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "f_score",
+        "ks_statistic": 0.15,
+        "p_value": 0.998,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "m_score",
+        "ks_statistic": 0.15,
+        "p_value": 0.998,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "kolmogorov_smirnov",
+        "column": "rfm_total_score",
+        "ks_statistic": 0.25,
+        "p_value": 0.7838,
+        "distributions_similar": "True",
+        "interpretation": "Distributions are statistically similar"
+      },
+      {
+        "test": "chi_square",
+        "column": "customer_id",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 10,
+        "synthetic_categories": 8
+      },
+      {
+        "test": "chi_square",
+        "column": "full_name",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 10,
+        "synthetic_categories": 8
+      },
+      {
+        "test": "chi_square",
+        "column": "email",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 10,
+        "synthetic_categories": 8
+      },
+      {
+        "test": "chi_square",
+        "column": "age_group",
+        "chi2_statistic": 10.0,
+        "p_value": 0.0016,
+        "distributions_similar": "False",
+        "real_categories": 2,
+        "synthetic_categories": 2
+      },
+      {
+        "test": "chi_square",
+        "column": "country",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 6,
+        "synthetic_categories": 5
+      },
+      {
+        "test": "chi_square",
+        "column": "city",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 10,
+        "synthetic_categories": 8
+      },
+      {
+        "test": "chi_square",
+        "column": "registration_date",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 10,
+        "synthetic_categories": 8
+      },
+      {
+        "test": "chi_square",
+        "column": "avg_transaction_amount",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 9,
+        "synthetic_categories": 8
+      },
+      {
+        "test": "chi_square",
+        "column": "std_transaction_amount",
+        "chi2_statistic": 0.8889,
+        "p_value": 0.6412,
+        "distributions_similar": "True",
+        "real_categories": 3,
+        "synthetic_categories": 3
+      },
+      {
+        "test": "chi_square",
+        "column": "max_transaction_amount",
+        "chi2_statistic": 6.2667,
+        "p_value": 0.394,
+        "distributions_similar": "True",
+        "real_categories": 7,
+        "synthetic_categories": 7
+      },
+      {
+        "test": "chi_square",
+        "column": "customer_segment",
+        "chi2_statistic": Infinity,
+        "p_value": 0.0,
+        "distributions_similar": "False",
+        "real_categories": 6,
+        "synthetic_categories": 5
+      },
+      {
+        "test": "correlation_preservation",
+        "max_correlation_diff": 0.5923,
+        "avg_correlation_diff": 0.1865,
+        "threshold": 0.1,
+        "passed": false,
+        "worst_pairs": [
+          {
+            "col1": "age",
+            "col2": "m_score",
+            "difference": 0.5922983541827515
+          },
+          {
+            "col1": "m_score",
+            "col2": "age",
+            "difference": 0.5922983541827515
+          },
+          {
+            "col1": "age",
+            "col2": "lifetime_value",
+            "difference": 0.5342933541088736
+          },
+          {
+            "col1": "lifetime_value",
+            "col2": "age",
+            "difference": 0.5342933541088736
+          },
+          {
+            "col1": "age",
+            "col2": "avg_order_value",
+            "difference": 0.5213528964200542
+          }
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "real_row_count": 10,
+  "synthetic_row_count": 20,
+  "run_date": "2026-05-21",
+  "sdv_available": false
+}

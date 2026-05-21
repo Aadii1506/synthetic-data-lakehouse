@@ -83,7 +83,10 @@ _checkpoints/
 derby.log
 metastore_db/
 spark-warehouse/
-
+.env
+*.parquet
+.env*
+run.bat
 # ============================================
 # Synthetic data & ML artifacts
 # ============================================
